@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#072556"/>
+      <stop offset="55%" stop-color="#041534"/>
+      <stop offset="100%" stop-color="#020a1a"/>
+    </linearGradient>
+    <linearGradient id="shard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0077ff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="460" fill="url(#bg)"/>
+  <polygon points="0,330 400,210 400,460 0,460" fill="#00e5ff" opacity="0.1"/>
+  <polygon points="260,0 400,0 400,190 190,110" fill="url(#shard)" opacity="0.25"/>
+  <polygon points="0,80 120,0 165,0 0,150" fill="#38b6ff" opacity="0.18"/>
+  <!-- Stylized silhouette placeholder -->
+  <circle cx="200" cy="175" r="62" fill="#0d3b7a" stroke="#00e5ff" stroke-width="3"/>
+  <path d="M92 380 C92 296 142 260 200 260 C258 260 308 296 308 380" fill="#0a2d61" stroke="#00e5ff" stroke-width="3"/>
+  <!-- Geometric HUD accents -->
+  <line x1="32" y1="36" x2="110" y2="36" stroke="#00e5ff" stroke-width="3"/>
+  <line x1="32" y1="46" x2="72" y2="46" stroke="#7de6fd" stroke-width="2" opacity="0.7"/>
+  <text x="200" y="424" text-anchor="middle" fill="#7de6fd" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4">PROFILE PHOTO</text>
+</svg>

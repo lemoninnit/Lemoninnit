@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lenon Lee Natividad | Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Lenon Lee Natividad — IT & Programming Intern Applicant. Persona 3 Reload–inspired responsive web experience built with HTML, CSS, and Vanilla JavaScript."
+  />
+  <meta name="theme-color" content="#030c1f" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Google Fonts: Geometric Display + Crisp UI Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Orbitron:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Animated Shards Canvas -->
+  <canvas id="p3r-bg-canvas" class="p3r-bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Watermark Phase Number -->
+  <div id="section-watermark" class="section-watermark" aria-hidden="true">01</div>
+
+  <!-- Fast Non-Blocking P3R Loading Curtain -->
+  <div id="p3r-loader" class="p3r-loader" role="status" aria-label="Loading portfolio">
+    <div class="loader-hud">
+      <div class="loader-label">NOW LOADING<span class="loader-dots" aria-hidden="true">...</span></div>
+      <div class="loader-track">
+        <div id="loader-fill" class="loader-fill"></div>
+      </div>
+      <div id="loader-percent" class="loader-percent">0%</div>
+    </div>
+  </div>
+
+  <!-- Sticky P3R HUD Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Go to Home">
+        <span class="brand-shard" aria-hidden="true"></span>
+        <span class="brand-text" id="nav-brand-name">LENON LEE</span>
+        <span class="brand-tag">PORTFOLIO</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home"><span class="nav-num">01</span> Home</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects"><span class="nav-num">02</span> Projects</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-num">03</span> Skills</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-num">04</span> Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Bonus: Dark Hour / Daylight Theme Toggle (saved in localStorage) -->
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Switch color theme"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label" id="theme-label">DARK HOUR</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Responsive Mobile Navigation Drawer -->
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-section="home"><span class="nav-num">01</span> HOME</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span class="nav-num">02</span> PROJECTS</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span class="nav-num">03</span> SKILLS</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span class="nav-num">04</span> CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         01 // HOME SECTION (Required: Name, Profile Picture, Short Bio)
+         ==================================================================== -->
+    <section id="home" class="section hero-section" data-watermark="01" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <!-- Left Column: Identity, Bio & CTAs -->
+        <div class="hero-content" data-reveal>
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status">Available for Internship</span>
+          </div>
+
+          <p class="hero-role" id="hero-role">IT &amp; Programming Intern Applicant</p>
+
+          <h1 class="hero-name" id="hero-name">
+            <span class="hero-name-first" id="hero-first-name">LENON LEE</span>
+            <span class="hero-name-last" id="hero-last-name">NATIVIDAD</span>
+          </h1>
+
+          <p class="hero-tagline" id="hero-tagline">
+            Building clean, responsive, and interactive web experiences.
+          </p>
+
+          <div class="hero-bio" id="hero-bio">
+            <!-- Populated from js/config.js -->
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>VIEW PROJECTS</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>CONTACT ME</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights" id="hero-highlights" aria-label="Quick highlights">
+            <!-- Populated from js/config.js -->
+          </div>
+        </div>
+
+        <!-- Right Column: Angled P3R Portrait Card -->
+        <div class="hero-visual" data-reveal>
+          <div class="portrait-stage">
+            <div class="portrait-shard-back" aria-hidden="true"></div>
+            <div class="portrait-shard-accent" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img
+                id="hero-avatar"
+                src="assets/avatar-placeholder.svg"
+                alt="Lenon Lee Natividad profile picture"
+                class="portrait-img"
+                width="400"
+                height="460"
+              />
+              <div class="portrait-hud-bar">
+                <span class="portrait-hud-tag">ARCANA // DEV</span>
+                <span class="portrait-hud-loc" id="hero-location">Philippines</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 // PROJECTS SECTION (Required: 2+ Projects + Bonus GitHub API)
+         ==================================================================== -->
+    <section id="projects" class="section projects-section" data-watermark="02" aria-labelledby="projects-heading">
+      <div class="container">
+        <!-- P3R Razor-Cut Geometric Section Header -->
+        <div class="p3r-section-header" data-reveal>
+          <div class="p3r-header-banner">
+            <span class="p3r-shard-back" aria-hidden="true"></span>
+            <span class="p3r-shard-peak" aria-hidden="true"></span>
+            <span class="p3r-header-slash" aria-hidden="true"></span>
+            <span class="p3r-header-index">02</span>
+            <h2 id="projects-heading" class="p3r-header-title">PROJECTS</h2>
+          </div>
+          <p class="section-subtitle">
+            Featured builds showcasing responsive layouts, clean JavaScript architecture, and interactive UI design.
+          </p>
+        </div>
+
+        <!-- Featured Projects Grid (Rendered from js/config.js) -->
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <!-- Cards injected by js/app.js -->
+        </div>
+
+        <!-- Bonus: Dynamic GitHub Repositories via GitHub REST API -->
+        <div class="github-panel" data-reveal>
+          <div class="github-panel-head">
+            <div>
+              <span class="panel-kicker">LIVE API INTEGRATION</span>
+              <h3 class="github-panel-title">GitHub Repositories</h3>
+              <p class="github-panel-desc" id="github-status-text">
+                Dynamically fetched from the public GitHub REST API.
+              </p>
+            </div>
+
+            <form id="github-lookup-form" class="github-lookup-form" novalidate>
+              <label for="github-username-input" class="sr-only">GitHub Username</label>
+              <input
+                type="text"
+                id="github-username-input"
+                class="p3r-input github-input"
+                placeholder="Enter GitHub username..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-primary btn-sm">FETCH REPOS</button>
+            </form>
+          </div>
+
+          <div id="github-repos-grid" class="github-repos-grid" aria-live="polite">
+            <!-- Dynamically populated via GitHub API -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 // SKILLS SECTION (P3R Social Stats Style)
+         ==================================================================== -->
+    <section id="skills" class="section skills-section" data-watermark="03" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="p3r-section-header" data-reveal>
+          <div class="p3r-header-banner">
+            <span class="p3r-shard-back" aria-hidden="true"></span>
+            <span class="p3r-shard-peak" aria-hidden="true"></span>
+            <span class="p3r-header-slash" aria-hidden="true"></span>
+            <span class="p3r-header-index">03</span>
+            <h2 id="skills-heading" class="p3r-header-title">SKILLS</h2>
+          </div>
+          <p class="section-subtitle">
+            Core web development and IT operations competencies organized by discipline.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="skill-tabs" role="tablist" aria-label="Filter skills by category" data-reveal>
+          <button type="button" class="skill-tab active" role="tab" aria-selected="true" data-filter="all">ALL</button>
+          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="frontend">FRONTEND</button>
+          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="backend">BACKEND &amp; DATA</button>
+          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="tools">TOOLS &amp; DEPLOY</button>
+        </div>
+
+        <!-- Skill Bars Grid -->
+        <div id="skills-grid" class="skills-grid" data-reveal>
+          <!-- Injected by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 // CONTACT SECTION (Required: Name, Email, Message + Success Alert)
+         ==================================================================== -->
+    <section id="contact" class="section contact-section" data-watermark="04" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="p3r-section-header" data-reveal>
+          <div class="p3r-header-banner">
+            <span class="p3r-shard-back" aria-hidden="true"></span>
+            <span class="p3r-shard-peak" aria-hidden="true"></span>
+            <span class="p3r-header-slash" aria-hidden="true"></span>
+            <span class="p3r-header-index">04</span>
+            <h2 id="contact-heading" class="p3r-header-title">CONTACT</h2>
+          </div>
+          <p class="section-subtitle">
+            Have an internship opportunity, feedback, or project idea? Drop a message via the mail terminal below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: P3R Mail Channels Card -->
+          <aside class="mail-info-card" data-reveal aria-label="Direct contact channels">
+            <div class="mail-watermark" aria-hidden="true">MAIL</div>
+            <span class="panel-kicker">DIRECT CHANNELS</span>
+            <h3 class="mail-info-title">Let's Connect</h3>
+            <p class="mail-info-copy" id="contact-availability">
+              Open for IT &amp; Operations (IT &amp; Programming) Internship.
+            </p>
+
+            <div class="mail-channel-list">
+              <a id="contact-email-link" href="mailto:lenonleenatividad4@gmail.com" class="mail-channel-row">
+                <span class="mail-channel-badge">EMAIL</span>
+                <span class="mail-channel-value" id="contact-email-text">lenonleenatividad4@gmail.com</span>
+              </a>
+              <a id="contact-github-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" class="mail-channel-row">
+                <span class="mail-channel-badge">GITHUB</span>
+                <span class="mail-channel-value">View GitHub Profile ↗</span>
+              </a>
+              <a id="contact-linkedin-link" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="mail-channel-row">
+                <span class="mail-channel-badge">LINKEDIN</span>
+                <span class="mail-channel-value">Connect on LinkedIn ↗</span>
+              </a>
+            </div>
+          </aside>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="mail-form-card" data-reveal>
+            <div class="mail-form-accent" aria-hidden="true"></div>
+            <h3 class="mail-form-title">NEW MESSAGE</h3>
+
+            <!-- Inline Success Alert (shown on valid submit) -->
+            <div id="form-success-alert" class="form-alert form-alert-success" role="alert" hidden>
+              <div class="form-alert-icon" aria-hidden="true">✓</div>
+              <div>
+                <strong>Message Sent!</strong>
+                <p id="form-success-detail">Thank you for reaching out. Your message has been received.</p>
+              </div>
+              <button type="button" id="dismiss-alert-btn" class="alert-close-btn" aria-label="Dismiss alert">×</button>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name" class="form-label">NAME <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="p3r-input"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-label">EMAIL <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="p3r-input"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="contact-message" class="form-label">MESSAGE <span class="req">*</span></label>
+                  <span class="char-count" id="message-char-count">0 / 500</span>
+                </div>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  maxlength="500"
+                  class="p3r-input p3r-textarea"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>SEND MESSAGE</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="footer-year">2026</span> <strong id="footer-name">Lenon Lee Natividad</strong>. Built with HTML, CSS &amp; Vanilla JavaScript.
+      </p>
+      <div class="footer-hud">
+        <a href="#home" class="footer-top-link">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span id="modal-rank" class="modal-rank">RANK 01</span>
+          <h3 id="modal-title" class="modal-title">Project Title</h3>
+        </div>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close project details">
+          <span>ESC</span> ×
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-preview-wrap">
+          <img id="modal-image" src="assets/project-1.svg" alt="" class="modal-preview-img" />
+        </div>
+        <p id="modal-desc" class="modal-desc"></p>
+        <div id="modal-tech" class="tech-tags"></div>
+      </div>
+      <div class="modal-foot">
+        <a id="modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">LIVE DEMO ↗</a>
+        <a id="modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">SOURCE CODE ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Toast Notification -->
+  <div id="hud-toast" class="hud-toast" role="status" aria-live="polite" hidden>
+    <span class="toast-bar" aria-hidden="true"></span>
+    <span id="hud-toast-text">Notification</span>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

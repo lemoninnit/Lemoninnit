@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#051c42"/>
+      <stop offset="100%" stop-color="#020b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#p2bg)"/>
+  <polygon points="0,0 260,0 140,360 0,360" fill="#00b4d8" opacity="0.14"/>
+  <polygon points="480,360 640,120 640,360" fill="#00e5ff" opacity="0.14"/>
+  <!-- Mock IT Helpdesk Dashboard -->
+  <rect x="52" y="48" width="536" height="256" rx="10" fill="#061836" stroke="#38b6ff" stroke-opacity="0.4" stroke-width="2"/>
+  <!-- KPI Boxes -->
+  <rect x="76" y="72" width="150" height="64" rx="6" fill="#0a2858" stroke="#00e5ff" stroke-opacity="0.5"/>
+  <rect x="245" y="72" width="150" height="64" rx="6" fill="#0a2858"/>
+  <rect x="414" y="72" width="150" height="64" rx="6" fill="#0a2858"/>
+  <rect x="92" y="90" width="60" height="10" rx="3" fill="#00e5ff"/>
+  <rect x="92" y="108" width="102" height="12" rx="3" fill="#e6f7ff" opacity="0.85"/>
+  <rect x="261" y="90" width="60" height="10" rx="3" fill="#38b6ff"/>
+  <rect x="261" y="108" width="90" height="12" rx="3" fill="#e6f7ff" opacity="0.85"/>
+  <rect x="430" y="90" width="60" height="10" rx="3" fill="#ff2a6d"/>
+  <rect x="430" y="108" width="84" height="12" rx="3" fill="#e6f7ff" opacity="0.85"/>
+  <!-- Ticket Rows -->
+  <rect x="76" y="156" width="488" height="34" rx="5" fill="#0c2f66"/>
+  <rect x="76" y="200" width="488" height="34" rx="5" fill="#09234d"/>
+  <rect x="76" y="244" width="488" height="34" rx="5" fill="#0c2f66"/>
+  <rect x="92" y="168" width="180" height="10" rx="3" fill="#e6f7ff" opacity="0.85"/>
+  <rect x="480" y="165" width="66" height="16" rx="8" fill="#00e5ff" fill-opacity="0.25" stroke="#00e5ff"/>
+  <text x="72" y="336" fill="#7de6fd" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">PULSEDESK // IT TICKET PORTAL</text>
+</svg>
