@@ -4,9 +4,7 @@ An interactive, Persona 3 Reload–inspired personal portfolio website built wit
 
 ## Live Deployed Website
 
-> **Live Demo:** `[PASTE YOUR LIVE DEPLOYED URL HERE — e.g., https://lemoninnit.github.io/ or https://your-site.vercel.app]`
-
-*(Update the link above after deploying to Vercel, GitHub Pages, Netlify, or Render.)*
+> **Live Demo:** https://lemoninnit.vercel.app/
 
 ---
 
