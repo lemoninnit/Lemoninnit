@@ -33,8 +33,8 @@ No build step or package installation is required.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/lemoninnit/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/lemoninnit/Lemoninnit.git
+cd Lemoninnit
 
 # 2. Run locally (choose any static server, or open index.html directly)
 # Option A: VS Code Live Server extension -> Right-click index.html -> "Open with Live Server"
