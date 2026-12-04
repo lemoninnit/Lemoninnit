@@ -4,6 +4,10 @@
  * ============================================================================
  * Single source of truth for profile, projects, experience, education,
  * certifications, skills, GitHub API integration, and contact details.
+ *
+ * SCREENSHOT PLACEHOLDERS:
+ * Drop real project screenshots into assets/ (e.g., assets/serviline.png)
+ * and update each project's `image` field below.
  */
 
 window.PORTFOLIO_CONFIG = {
@@ -17,7 +21,7 @@ window.PORTFOLIO_CONFIG = {
     tagline: "Building full-stack web & mobile applications from Cebu City, Philippines.",
     location: "Tisa, Cebu City, Philippines",
     status: "Open for IT & Operations Internship",
-    avatar: "assets/avatar-placeholder.svg", // Swap to "assets/profile.jpg" whenever ready
+    avatar: "assets/avatar-placeholder.svg", // Swap to "assets/profile.jpg" when ready
     bio: [
       "I am a fourth-year Bachelor of Science in Information Technology student at Cebu Institute of Technology – University. Since May 2026 I have worked as a freelance frontend and full-stack web developer, building web applications for clients.",
       "I am looking for an internship where I can apply what I have learned in school, work with an experienced team, and gain practical experience in real software projects."
@@ -30,8 +34,7 @@ window.PORTFOLIO_CONFIG = {
   },
 
   /**
-   * 5 Real Projects — ServiLine, InkPrinta PIMS, CipherQuest, EZTasks, PAWPAW
-   * Add specific live URLs or individual GitHub repo links to demoUrl/repoUrl anytime.
+   * 6 Real Projects — Replace each SVG placeholder `image` with real screenshots anytime.
    */
   projects: [
     {
@@ -44,27 +47,50 @@ window.PORTFOLIO_CONFIG = {
       fullDesc:
         "Developed a digital service portal for the residents and administrators of Barangay Labangon, available on web and mobile. Residents can file reports, request official certificates, pay through GCash, and view community announcements. Frontend and backend deployed on Render.",
       tech: ["React", "Vite", "Spring Boot", "Supabase", "Android", "Kotlin", "Render"],
-      image: "assets/project-serviline.svg",
-      demoUrl: "",
+      image: "assets/project-serviline.svg", // Replace with real screenshot anytime
+      liveLinks: [
+        { label: "LIVE SITE", url: "https://serviline-web.onrender.com/" }
+      ],
       repoUrl: "https://github.com/lemoninnit"
     },
     {
       id: "inkprinta-pims",
       rank: "RANK 02",
-      arcana: "FULL-STACK · CLIENT SYSTEM",
+      arcana: "PRODUCTION CLIENT SYSTEM",
       title: "InkPrinta PIMS",
       shortDesc:
-        "Unified print management system for InkPrinta (DTF/T-shirts) and Cebu Pop Print (jigsaw puzzles) with customer portal & admin board.",
+        "Real-time print management system powering InkPrinta (DTF/T-shirts) and Cebu Pop Print (jigsaw puzzles) with customer portals & admin analytics.",
       fullDesc:
-        "Developed one print management system for two brands: InkPrinta (custom T-shirt and Direct-to-Film printing) and Cebu Pop Print (personalized jigsaw puzzle printing). Built a self-service order portal for customers, a real-time admin ticket board for managing orders, and an admin analytics dashboard. Deployed on Firebase Hosting using Vite and Firebase CLI.",
+        "Developed one real-time print management system for two active printing brands: InkPrinta (custom T-shirt and Direct-to-Film printing) and Cebu Pop Print (personalized jigsaw puzzle printing). Built self-service customer order portals, a real-time admin ticket board for managing orders, and an admin analytics dashboard. Deployed on Firebase Hosting using Vite and Firebase CLI.",
+      notice:
+        "Active production client business system — view only, please do not submit test orders or spam.",
       tech: ["React 18", "TypeScript", "Firebase Firestore", "Firebase Storage", "Vite", "Firebase Hosting"],
-      image: "assets/project-inkprinta.svg",
-      demoUrl: "",
+      image: "assets/project-inkprinta.svg", // Replace with real screenshot anytime
+      liveLinks: [
+        { label: "INKPRINTA PORTAL", url: "https://order.inkprinta.com/" },
+        { label: "CEBU POP PRINT", url: "https://cpp.inkprinta.com/" }
+      ],
+      repoUrl: "https://github.com/lemoninnit"
+    },
+    {
+      id: "inkprinta-apparel",
+      rank: "RANK 03",
+      arcana: "WEB PLATFORM · APPAREL",
+      title: "InkPrinta — Custom Apparel Platform",
+      shortDesc:
+        "Custom apparel web platform showcasing personalized T-shirt and print offerings for the InkPrinta brand.",
+      fullDesc:
+        "Built a dedicated web platform for InkPrinta focused on custom apparel browsing and order workflows, designed with a clean responsive layout and deployed on Render.",
+      tech: ["React", "Vite", "CSS3", "Responsive UI", "Render"],
+      image: "assets/project-inkprinta-apparel.svg", // Replace with real screenshot anytime
+      liveLinks: [
+        { label: "LIVE SITE", url: "https://inkprinta.onrender.com/" }
+      ],
       repoUrl: "https://github.com/lemoninnit"
     },
     {
       id: "cipherquest",
-      rank: "RANK 03",
+      rank: "RANK 04",
       arcana: "FULL-STACK · EDTECH",
       title: "CipherQuest",
       shortDesc:
@@ -72,13 +98,15 @@ window.PORTFOLIO_CONFIG = {
       fullDesc:
         "Developed a gamified web-based e-learning platform that teaches data encryption and decryption using the Caesar, Vigenère, and Playfair ciphers. Built interactive mini-games and a progression system where the server tracks and verifies each player's progress. Frontend deployed on Cloudflare Workers and backend on Render.",
       tech: ["React", "Vite", "Spring Boot", "Supabase", "Cloudflare Workers", "Render"],
-      image: "assets/project-cipherquest.svg",
-      demoUrl: "",
+      image: "assets/project-cipherquest.svg", // Replace with real screenshot anytime
+      liveLinks: [
+        { label: "LIVE SITE", url: "https://citu.cipherquest.workers.dev/" }
+      ],
       repoUrl: "https://github.com/lemoninnit"
     },
     {
       id: "eztasks",
-      rank: "RANK 04",
+      rank: "RANK 05",
       arcana: "FULL-STACK · PRODUCTIVITY",
       title: "EZTasks",
       shortDesc:
@@ -86,22 +114,25 @@ window.PORTFOLIO_CONFIG = {
       fullDesc:
         "Developed a full-stack task management web application for teams, combining a modern dark glassmorphism interface with a Spring Boot and Supabase backend for managing team tasks cleanly. Frontend and backend deployed on Render.",
       tech: ["React", "Vite", "Spring Boot", "Supabase", "Render"],
-      image: "assets/project-eztasks.svg",
-      demoUrl: "",
+      image: "assets/project-eztasks.svg", // Replace with real screenshot anytime
+      liveLinks: [
+        { label: "LIVE SITE", url: "https://eztasks-frontend.onrender.com/" }
+      ],
       repoUrl: "https://github.com/lemoninnit"
     },
     {
       id: "pawpaw",
-      rank: "RANK 05",
-      arcana: "JAVA GAME DEV",
+      rank: "RANK 06",
+      arcana: "JAVA DESKTOP GAME",
       title: "PAWPAW",
       shortDesc:
         "Java adventure game where players control a cat exploring an island, collecting items, solving puzzles, and evading monsters.",
       fullDesc:
-        "Developed a Java adventure game where the player controls a cat exploring an island, collecting items, solving puzzles, and avoiding monsters—built to sharpen object-oriented design and game-loop logic.",
+        "Developed a Java desktop adventure game where the player controls a cat exploring an island, collecting items, solving puzzles, and avoiding monsters—built to sharpen object-oriented design and game-loop logic. Screenshots showcase coming soon.",
+      notice: "Desktop Java application (not web-deployed) — gameplay screenshots placeholder ready.",
       tech: ["Java", "OOP", "Game Logic"],
-      image: "assets/project-pawpaw.svg",
-      demoUrl: "",
+      image: "assets/project-pawpaw.svg", // Replace with gameplay screenshot when ready
+      liveLinks: [],
       repoUrl: "https://github.com/lemoninnit"
     }
   ],
@@ -211,7 +242,7 @@ window.PORTFOLIO_CONFIG = {
     email: "lenonleenatividad4@gmail.com",
     githubUrl: "https://github.com/lemoninnit",
     githubLabel: "github.com/lemoninnit",
-    linkedinUrl: "https://www.linkedin.com/in/lenon-lee-natividad-128415416",
+    linkedinUrl: "https://www.linkedin.com/in/lenon-lee-natividad-128415416/",
     linkedinLabel: "linkedin.com/in/lenon-lee-natividad",
     availability:
       "Fourth-year BSIT student at CIT-U seeking an IT & Operations (IT & Programming) Internship in Cebu City. References available upon request."

@@ -842,8 +842,18 @@ textarea {
 .project-desc {
   color: var(--text-secondary);
   font-size: 0.94rem;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   flex: 1;
+}
+
+.project-notice {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  padding: 9px 12px;
+  margin-bottom: 14px;
+  background: rgba(255, 42, 109, 0.1);
+  border-left: 3px solid var(--accent-crimson);
+  color: var(--text-primary);
 }
 
 .tech-tags {

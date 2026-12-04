@@ -289,6 +289,16 @@
     document.getElementById("modal-title").textContent = project.title;
     document.getElementById("modal-desc").textContent = project.fullDesc || project.shortDesc;
 
+    const noticeEl = document.getElementById("modal-notice");
+    if (noticeEl) {
+      if (project.notice) {
+        noticeEl.textContent = `Note: ${project.notice}`;
+        noticeEl.hidden = false;
+      } else {
+        noticeEl.hidden = true;
+      }
+    }
+
     const img = document.getElementById("modal-image");
     img.src = project.image;
     img.alt = `${project.title} preview`;
@@ -302,19 +312,29 @@
       techWrap.appendChild(span);
     });
 
-    const demoBtn = document.getElementById("modal-demo");
-    const repoBtn = document.getElementById("modal-repo");
-    if (project.demoUrl) {
-      demoBtn.href = project.demoUrl;
-      demoBtn.hidden = false;
-    } else {
-      demoBtn.hidden = true;
-    }
-    if (project.repoUrl) {
-      repoBtn.href = project.repoUrl;
-      repoBtn.hidden = false;
-    } else {
-      repoBtn.hidden = true;
+    const foot = document.getElementById("modal-foot");
+    if (foot) {
+      foot.innerHTML = "";
+      const liveLinks = Array.isArray(project.liveLinks) ? project.liveLinks : [];
+      liveLinks.forEach((link) => {
+        const a = document.createElement("a");
+        a.className = "btn btn-primary btn-sm";
+        a.href = link.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = `${link.label} ↗`;
+        foot.appendChild(a);
+      });
+
+      if (project.repoUrl) {
+        const repo = document.createElement("a");
+        repo.className = "btn btn-secondary btn-sm";
+        repo.href = project.repoUrl;
+        repo.target = "_blank";
+        repo.rel = "noopener noreferrer";
+        repo.textContent = "GITHUB ↗";
+        foot.appendChild(repo);
+      }
     }
 
     modal.hidden = false;
@@ -387,16 +407,37 @@
       inspectBtn.className = "project-link-btn primary";
       inspectBtn.textContent = "DETAILS";
       inspectBtn.addEventListener("click", () => openProjectModal(project));
+      actions.appendChild(inspectBtn);
 
-      const repoLink = document.createElement("a");
-      repoLink.className = "project-link-btn";
-      repoLink.href = project.repoUrl || "#";
-      repoLink.target = "_blank";
-      repoLink.rel = "noopener noreferrer";
-      repoLink.textContent = "CODE ↗";
+      const liveLinks = Array.isArray(project.liveLinks) ? project.liveLinks : [];
+      liveLinks.forEach((link) => {
+        const liveA = document.createElement("a");
+        liveA.className = "project-link-btn";
+        liveA.href = link.url;
+        liveA.target = "_blank";
+        liveA.rel = "noopener noreferrer";
+        liveA.textContent = `${link.label} ↗`;
+        actions.appendChild(liveA);
+      });
 
-      actions.append(inspectBtn, repoLink);
-      body.append(arcana, title, desc, tags, actions);
+      if (project.repoUrl && liveLinks.length < 2) {
+        const repoLink = document.createElement("a");
+        repoLink.className = "project-link-btn";
+        repoLink.href = project.repoUrl;
+        repoLink.target = "_blank";
+        repoLink.rel = "noopener noreferrer";
+        repoLink.textContent = "GITHUB ↗";
+        actions.appendChild(repoLink);
+      }
+
+      body.append(arcana, title, desc);
+      if (project.notice) {
+        const notice = document.createElement("p");
+        notice.className = "project-notice";
+        notice.textContent = project.notice;
+        body.appendChild(notice);
+      }
+      body.append(tags, actions);
       card.append(media, body);
       grid.appendChild(card);
     });

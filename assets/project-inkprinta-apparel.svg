@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="iabg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#072352"/>
+      <stop offset="100%" stop-color="#020b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#iabg)"/>
+  <polygon points="360,0 640,0 640,260 280,360" fill="#00e5ff" opacity="0.12"/>
+  <polygon points="0,240 210,160 150,360 0,360" fill="#ff2a6d" opacity="0.14"/>
+  <!-- Customizer Studio Window -->
+  <rect x="48" y="46" width="544" height="254" rx="10" fill="#061735" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Left Apparel Preview Canvas -->
+  <rect x="72" y="70" width="248" height="206" rx="8" fill="#041129" stroke="#1b4d89"/>
+  <!-- Stylized T-Shirt Outline -->
+  <path d="M158 106 L176 96 C188 108 204 108 216 96 L234 106 L264 132 L248 156 L234 146 L234 248 L158 248 L158 146 L144 156 L128 132 Z" fill="#0d346e" stroke="#00e5ff" stroke-width="2.5"/>
+  <polygon points="184,154 208,154 202,190 190,190" fill="#00e5ff" opacity="0.85"/>
+  <!-- Right Controls Panel -->
+  <rect x="342" y="70" width="226" height="44" rx="6" fill="#0a2858" stroke="#00e5ff" stroke-opacity="0.5"/>
+  <text x="358" y="97" fill="#f4f9ff" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">CUSTOM APPAREL STUDIO</text>
+  <!-- Color Swatches -->
+  <circle cx="362" cy="142" r="11" fill="#00e5ff"/>
+  <circle cx="394" cy="142" r="11" fill="#f4f9ff"/>
+  <circle cx="426" cy="142" r="11" fill="#ff2a6d"/>
+  <circle cx="458" cy="142" r="11" fill="#1677ff"/>
+  <circle cx="490" cy="142" r="11" fill="#0a1f45" stroke="#7de6fd"/>
+  <!-- Size & Order Spec Bars -->
+  <rect x="342" y="170" width="226" height="36" rx="6" fill="#09234d"/>
+  <rect x="342" y="216" width="226" height="48" rx="6" fill="#00e5ff" fill-opacity="0.2" stroke="#00e5ff"/>
+  <text x="455" y="245" text-anchor="middle" fill="#f4f9ff" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">PREVIEW &amp; CUSTOMIZE</text>
+  <text x="48" y="334" fill="#7de6fd" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">INKPRINTA // CUSTOM APPAREL PLATFORM</text>
+</svg>

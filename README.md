@@ -13,7 +13,7 @@ A responsive, lightweight personal portfolio for **Lenon Lee O. Natividad** (4th
 ## Features
 
 - **Home (`#home`):** Name, angled profile portrait frame, CIT-U / freelance full-stack overview, bio, quick highlights, and primary CTAs.
-- **Projects (`#projects`):** 5 real projects (**ServiLine**, **InkPrinta PIMS**, **CipherQuest**, **EZTasks**, **PAWPAW**) rendered as Social Link–style cards with custom SVG artwork, tech stack tags, and an interactive **Project Detail Modal** (`ESC` supported).
+- **Projects (`#projects`):** 6 real projects (**ServiLine**, **InkPrinta PIMS**, **InkPrinta Custom Apparel Platform**, **CipherQuest**, **EZTasks**, **PAWPAW**) rendered as Social Link–style cards with live deployed links, a view-only production client notice on InkPrinta PIMS, custom SVG artwork placeholders (ready to swap for screenshots), tech stack tags, and an interactive **Project Detail Modal** (`ESC` supported).
 - **Live GitHub Repositories (Bonus):** Automatically fetches public repositories for **`@lemoninnit`** from the **GitHub REST API** (`api.github.com/users/lemoninnit/repos`), with an interactive username lookup and graceful rate-limit/error states.
 - **Skills & Background (`#skills`):** Filterable technical skill bars (`ALL`, `FRONTEND`, `BACKEND & DB`, `CLOUD & DEPLOY`, `TOOLS & OPS`), plus Professional Experience, Academic History, Certifications, Soft Skills, and Languages.
 - **Contact (`#contact`):** P3R Mail–inspired contact terminal with direct channels (Email, Mobile, Location, GitHub, LinkedIn) and an interactive **Name / Email / Message** form with client-side validation, character counter, inline **Success Alert**, and floating HUD toast notification.
