@@ -71,8 +71,8 @@ Because the site uses pure HTML, CSS, and JavaScript (no build step required), y
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lemoninnit/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/lemoninnit/Lemoninnit.git
+   cd Lemoninnit
    ```
 2. **Start a local static server** *(recommended over opening `index.html` via `file://` so Web Audio SFX and media load reliably)*:
    - **Using VS Code Live Server**: Right-click `index.html` → **Open with Live Server**.
