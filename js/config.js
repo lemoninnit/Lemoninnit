@@ -21,7 +21,7 @@ window.PORTFOLIO_CONFIG = {
     tagline: "Building full-stack web & mobile applications from Cebu City, Philippines.",
     location: "Tisa, Cebu City, Philippines",
     status: "Open for IT & Operations Internship",
-    avatar: "assets/avatar-placeholder.svg", // Swap to "assets/profile.jpg" when ready
+    avatar: "assets/profile.jpg",
     bio: [
       "I am a fourth-year Bachelor of Science in Information Technology student at Cebu Institute of Technology – University. Since May 2026 I have worked as a freelance frontend and full-stack web developer, building web applications for clients.",
       "I am looking for an internship where I can apply what I have learned in school, work with an experienced team, and gain practical experience in real software projects."

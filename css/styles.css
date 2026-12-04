@@ -728,6 +728,7 @@ textarea {
   width: 100%;
   aspect-ratio: 400 / 460;
   object-fit: cover;
+  object-position: center top;
 }
 
 .portrait-hud-bar {
