@@ -14,11 +14,11 @@
   <polygon points="0,330 400,210 400,460 0,460" fill="#00e5ff" opacity="0.1"/>
   <polygon points="260,0 400,0 400,190 190,110" fill="url(#shard)" opacity="0.25"/>
   <polygon points="0,80 120,0 165,0 0,150" fill="#38b6ff" opacity="0.18"/>
-  <!-- Stylized silhouette placeholder -->
-  <circle cx="200" cy="175" r="62" fill="#0d3b7a" stroke="#00e5ff" stroke-width="3"/>
-  <path d="M92 380 C92 296 142 260 200 260 C258 260 308 296 308 380" fill="#0a2d61" stroke="#00e5ff" stroke-width="3"/>
-  <!-- Geometric HUD accents -->
+  <!-- Geometric emblem with initials -->
+  <polygon points="200,98 286,148 286,248 200,298 114,248 114,148" fill="#0a2d61" stroke="#00e5ff" stroke-width="3"/>
+  <text x="200" y="218" text-anchor="middle" fill="#f4f9ff" font-family="Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="4">LN</text>
   <line x1="32" y1="36" x2="110" y2="36" stroke="#00e5ff" stroke-width="3"/>
   <line x1="32" y1="46" x2="72" y2="46" stroke="#7de6fd" stroke-width="2" opacity="0.7"/>
-  <text x="200" y="424" text-anchor="middle" fill="#7de6fd" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4">PROFILE PHOTO</text>
+  <text x="200" y="346" text-anchor="middle" fill="#7de6fd" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5">LENON LEE O. NATIVIDAD</text>
+  <text x="200" y="368" text-anchor="middle" fill="#a8c4e4" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">BSIT 4TH YEAR · CIT-U</text>
 </svg>

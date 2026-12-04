@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="pwbg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#062859"/>
+      <stop offset="100%" stop-color="#020c1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#pwbg)"/>
+  <polygon points="0,250 640,210 640,360 0,360" fill="#00b4d8" opacity="0.14"/>
+  <!-- Game Viewport -->
+  <rect x="56" y="48" width="528" height="250" rx="10" fill="#041533" stroke="#00e5ff" stroke-opacity="0.5" stroke-width="2"/>
+  <!-- HUD Bar -->
+  <rect x="76" y="66" width="140" height="16" rx="4" fill="#0a2858"/>
+  <rect x="76" y="66" width="106" height="16" rx="4" fill="#00e6a8"/>
+  <text x="560" y="79" text-anchor="end" fill="#7de6fd" font-family="monospace" font-size="12" font-weight="700">STAGE 01 // ISLAND</text>
+  <!-- Stylized Island & Cat Silhouette -->
+  <ellipse cx="320" cy="238" rx="188" ry="38" fill="#0a2e63" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Cat Ears & Head -->
+  <polygon points="292,162 298,136 314,154" fill="#00e5ff"/>
+  <polygon points="348,162 342,136 326,154" fill="#00e5ff"/>
+  <circle cx="320" cy="176" r="28" fill="#0d3b7a" stroke="#00e5ff" stroke-width="3"/>
+  <circle cx="310" cy="173" r="3.5" fill="#f4f9ff"/>
+  <circle cx="330" cy="173" r="3.5" fill="#f4f9ff"/>
+  <!-- Collectible Crystals -->
+  <polygon points="190,196 202,174 214,196 202,216" fill="#00e5ff" opacity="0.85"/>
+  <polygon points="434,186 446,164 458,186 446,206" fill="#ff2a6d" opacity="0.85"/>
+  <text x="56" y="334" fill="#7de6fd" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">PAWPAW // JAVA ISLAND ADVENTURE GAME</text>
+</svg>

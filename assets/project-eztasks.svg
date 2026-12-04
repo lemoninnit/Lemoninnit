@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="ezbg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#051c42"/>
+      <stop offset="100%" stop-color="#020a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ezbg)"/>
+  <circle cx="520" cy="90" r="110" fill="#00e5ff" opacity="0.14"/>
+  <circle cx="130" cy="280" r="120" fill="#1677ff" opacity="0.16"/>
+  <!-- Glassmorphism Workspace Frame -->
+  <rect x="52" y="50" width="536" height="248" rx="14" fill="#0b244d" fill-opacity="0.72" stroke="#7de6fd" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="74" y="72" width="150" height="204" rx="10" fill="#061736" fill-opacity="0.75" stroke="#00e5ff" stroke-opacity="0.28"/>
+  <rect x="244" y="72" width="150" height="204" rx="10" fill="#061736" fill-opacity="0.75" stroke="#00e5ff" stroke-opacity="0.58"/>
+  <rect x="414" y="72" width="150" height="204" rx="10" fill="#061736" fill-opacity="0.75" stroke="#00e5ff" stroke-opacity="0.28"/>
+  <!-- Task Cards -->
+  <rect x="88" y="96" width="122" height="46" rx="6" fill="#0f3570" stroke="#7de6fd" stroke-opacity="0.25"/>
+  <rect x="88" y="154" width="122" height="46" rx="6" fill="#0f3570" stroke="#7de6fd" stroke-opacity="0.25"/>
+  <rect x="258" y="96" width="122" height="58" rx="6" fill="#00e5ff" fill-opacity="0.18" stroke="#00e5ff"/>
+  <rect x="258" y="166" width="122" height="46" rx="6" fill="#0f3570"/>
+  <rect x="428" y="96" width="122" height="46" rx="6" fill="#00e6a8" fill-opacity="0.16" stroke="#00e6a8"/>
+  <rect x="428" y="154" width="122" height="46" rx="6" fill="#0f3570"/>
+  <text x="52" y="334" fill="#7de6fd" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">EZTASKS // DARK GLASSMORPHISM TASK MANAGER</text>
+</svg>

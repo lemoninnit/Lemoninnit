@@ -107,7 +107,7 @@
       if (el) el.textContent = value;
     };
 
-    setText("nav-brand-name", p.firstName.toUpperCase());
+    setText("nav-brand-name", (p.brandName || p.firstName).toUpperCase());
     setText("hero-status", p.status);
     setText("hero-role", p.role);
     setText("hero-first-name", p.firstName.toUpperCase());
@@ -159,14 +159,123 @@
     const avail = document.getElementById("contact-availability");
     const emailLink = document.getElementById("contact-email-link");
     const emailText = document.getElementById("contact-email-text");
+    const mobileLink = document.getElementById("contact-mobile-link");
+    const mobileText = document.getElementById("contact-mobile-text");
+    const addressText = document.getElementById("contact-address-text");
     const githubLink = document.getElementById("contact-github-link");
+    const githubText = document.getElementById("contact-github-text");
     const linkedinLink = document.getElementById("contact-linkedin-link");
+    const linkedinText = document.getElementById("contact-linkedin-text");
 
     if (avail) avail.textContent = c.availability;
     if (emailLink) emailLink.href = `mailto:${c.email}`;
     if (emailText) emailText.textContent = c.email;
+    if (mobileLink && c.mobileHref) mobileLink.href = c.mobileHref;
+    if (mobileText && c.mobile) mobileText.textContent = c.mobile;
+    if (addressText && c.address) addressText.textContent = c.address;
     if (githubLink) githubLink.href = c.githubUrl;
+    if (githubText && c.githubLabel) githubText.textContent = `${c.githubLabel} ↗`;
     if (linkedinLink) linkedinLink.href = c.linkedinUrl;
+    if (linkedinText && c.linkedinLabel) linkedinText.textContent = `${c.linkedinLabel} ↗`;
+  }
+
+  function hydrateDossier() {
+    const expList = document.getElementById("experience-list");
+    if (expList && Array.isArray(CONFIG.experience)) {
+      expList.innerHTML = "";
+      CONFIG.experience.forEach((item) => {
+        const block = document.createElement("div");
+        block.className = "timeline-item";
+
+        const period = document.createElement("span");
+        period.className = "timeline-period";
+        period.textContent = item.period;
+
+        const heading = document.createElement("div");
+        heading.className = "timeline-heading";
+        heading.textContent = item.role;
+
+        const sub = document.createElement("div");
+        sub.className = "timeline-sub";
+        sub.textContent = item.org;
+
+        const ul = document.createElement("ul");
+        ul.className = "timeline-bullets";
+        item.bullets.forEach((b) => {
+          const li = document.createElement("li");
+          li.textContent = b;
+          ul.appendChild(li);
+        });
+
+        block.append(period, heading, sub, ul);
+        expList.appendChild(block);
+      });
+    }
+
+    const eduList = document.getElementById("education-list");
+    if (eduList && Array.isArray(CONFIG.education)) {
+      eduList.innerHTML = "";
+      CONFIG.education.forEach((item) => {
+        const block = document.createElement("div");
+        block.className = "timeline-item";
+
+        const period = document.createElement("span");
+        period.className = "timeline-period";
+        period.textContent = item.period;
+
+        const heading = document.createElement("div");
+        heading.className = "timeline-heading";
+        heading.textContent = item.degree;
+
+        const sub = document.createElement("div");
+        sub.className = "timeline-sub";
+        sub.textContent = `${item.school} · ${item.detail}`;
+
+        block.append(period, heading, sub);
+        eduList.appendChild(block);
+      });
+    }
+
+    const certList = document.getElementById("certifications-list");
+    if (certList && Array.isArray(CONFIG.certifications)) {
+      certList.innerHTML = "";
+      CONFIG.certifications.forEach((cert) => {
+        const row = document.createElement("div");
+        row.className = "cert-item";
+
+        const left = document.createElement("div");
+        const title = document.createElement("div");
+        title.className = "cert-title";
+        title.textContent = cert.title;
+
+        const issuer = document.createElement("div");
+        issuer.className = "cert-issuer";
+        issuer.textContent = cert.issuer;
+        left.append(title, issuer);
+
+        const date = document.createElement("span");
+        date.className = "cert-date";
+        date.textContent = cert.date;
+
+        row.append(left, date);
+        certList.appendChild(row);
+      });
+    }
+
+    const renderTagList = (id, items) => {
+      const container = document.getElementById(id);
+      if (!container || !Array.isArray(items)) return;
+      container.innerHTML = "";
+      items.forEach((text) => {
+        const tag = document.createElement("span");
+        tag.className = "tech-tag";
+        tag.textContent = text;
+        container.appendChild(tag);
+      });
+    };
+
+    renderTagList("soft-skills-list", CONFIG.softSkills);
+    renderTagList("languages-list", CONFIG.languages);
   }
 
   /* --------------------------------------------------------------------------
@@ -195,8 +304,18 @@
 
     const demoBtn = document.getElementById("modal-demo");
     const repoBtn = document.getElementById("modal-repo");
-    demoBtn.href = project.demoUrl || "#";
-    repoBtn.href = project.repoUrl || "#";
+    if (project.demoUrl) {
+      demoBtn.href = project.demoUrl;
+      demoBtn.hidden = false;
+    } else {
+      demoBtn.hidden = true;
+    }
+    if (project.repoUrl) {
+      repoBtn.href = project.repoUrl;
+      repoBtn.hidden = false;
+    } else {
+      repoBtn.hidden = true;
+    }
 
     modal.hidden = false;
     document.body.style.overflow = "hidden";
@@ -730,6 +849,7 @@
     initTheme();
     hydrateProfile();
     hydrateContactInfo();
+    hydrateDossier();
     renderProjects();
     initGitHubRepos();
     initSkills();

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lenon Lee Natividad | Portfolio</title>
+  <title>Lenon Lee O. Natividad | Portfolio</title>
   <meta
     name="description"
-    content="Personal portfolio of Lenon Lee Natividad — IT & Programming Intern Applicant. Persona 3 Reload–inspired responsive web experience built with HTML, CSS, and Vanilla JavaScript."
+    content="Personal portfolio of Lenon Lee O. Natividad — Fourth-year BSIT student at CIT-U and freelance full-stack web developer based in Cebu City, Philippines."
   />
   <meta name="theme-color" content="#030c1f" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -258,13 +258,48 @@
         <div class="skill-tabs" role="tablist" aria-label="Filter skills by category" data-reveal>
           <button type="button" class="skill-tab active" role="tab" aria-selected="true" data-filter="all">ALL</button>
           <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="frontend">FRONTEND</button>
-          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="backend">BACKEND &amp; DATA</button>
-          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="tools">TOOLS &amp; DEPLOY</button>
+          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="backend">BACKEND &amp; DB</button>
+          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="cloud">CLOUD &amp; DEPLOY</button>
+          <button type="button" class="skill-tab" role="tab" aria-selected="false" data-filter="tools">TOOLS &amp; OPS</button>
         </div>
 
         <!-- Skill Bars Grid -->
         <div id="skills-grid" class="skills-grid" data-reveal>
           <!-- Injected by js/app.js -->
+        </div>
+
+        <!-- Experience, Academic History & Certifications -->
+        <div class="dossier-grid" data-reveal>
+          <div class="dossier-card">
+            <span class="panel-kicker">EXPERIENCE</span>
+            <h3 class="dossier-title">Professional Experience</h3>
+            <div id="experience-list" class="dossier-stack"></div>
+          </div>
+
+          <div class="dossier-card">
+            <span class="panel-kicker">ACADEMIC HISTORY</span>
+            <h3 class="dossier-title">Education</h3>
+            <div id="education-list" class="dossier-stack"></div>
+          </div>
+
+          <div class="dossier-card">
+            <span class="panel-kicker">CREDENTIALS</span>
+            <h3 class="dossier-title">Certifications</h3>
+            <div id="certifications-list" class="cert-list"></div>
+          </div>
+
+          <div class="dossier-card">
+            <span class="panel-kicker">STRENGTHS &amp; LANGUAGES</span>
+            <h3 class="dossier-title">Additional Info</h3>
+            <div class="dossier-subblock">
+              <div class="dossier-sublabel">SOFT SKILLS</div>
+              <div id="soft-skills-list" class="tech-tags"></div>
+            </div>
+            <div class="dossier-subblock">
+              <div class="dossier-sublabel">LANGUAGES</div>
+              <div id="languages-list" class="tech-tags"></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -302,13 +337,21 @@
                 <span class="mail-channel-badge">EMAIL</span>
                 <span class="mail-channel-value" id="contact-email-text">lenonleenatividad4@gmail.com</span>
               </a>
-              <a id="contact-github-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" class="mail-channel-row">
-                <span class="mail-channel-badge">GITHUB</span>
-                <span class="mail-channel-value">View GitHub Profile ↗</span>
+              <a id="contact-mobile-link" href="tel:+639932886723" class="mail-channel-row">
+                <span class="mail-channel-badge">MOBILE</span>
+                <span class="mail-channel-value" id="contact-mobile-text">+63 993 288 6723</span>
               </a>
-              <a id="contact-linkedin-link" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="mail-channel-row">
+              <div class="mail-channel-row mail-channel-static">
+                <span class="mail-channel-badge">LOCATION</span>
+                <span class="mail-channel-value" id="contact-address-text">F. Llamas St., Tisa, Cebu City, Philippines</span>
+              </div>
+              <a id="contact-github-link" href="https://github.com/lemoninnit" target="_blank" rel="noopener noreferrer" class="mail-channel-row">
+                <span class="mail-channel-badge">GITHUB</span>
+                <span class="mail-channel-value" id="contact-github-text">github.com/lemoninnit ↗</span>
+              </a>
+              <a id="contact-linkedin-link" href="https://www.linkedin.com/in/lenon-lee-natividad-128415416" target="_blank" rel="noopener noreferrer" class="mail-channel-row">
                 <span class="mail-channel-badge">LINKEDIN</span>
-                <span class="mail-channel-value">Connect on LinkedIn ↗</span>
+                <span class="mail-channel-value" id="contact-linkedin-text">linkedin.com/in/lenon-lee-natividad ↗</span>
               </a>
             </div>
           </aside>
@@ -411,7 +454,7 @@
       </div>
       <div class="modal-body">
         <div class="modal-preview-wrap">
-          <img id="modal-image" src="assets/project-1.svg" alt="" class="modal-preview-img" />
+          <img id="modal-image" src="assets/project-serviline.svg" alt="" class="modal-preview-img" />
         </div>
         <p id="modal-desc" class="modal-desc"></p>
         <div id="modal-tech" class="tech-tags"></div>
